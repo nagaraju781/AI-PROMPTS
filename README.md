@@ -20,7 +20,7 @@ The biggest mistakes beginners make and how to avoid them.
 
 Focus only on practical skills that help me become productive as fast as possible.
 
-2/ The Real-World Practice:
+2) The Real-World Practice:
 
 Don't explain [CONCEPT].
 
@@ -31,7 +31,7 @@ If I make a mistake, don't reveal the answer. Instead, ask guiding questions tha
 Continue giving me new scenarios until I can solve them confidently without help.
 
 
-3)Concept simplifier:
+3) Concept simplifier:
 The content below is difficult to understand.
 
 First, identify the one key idea that makes everything else easier to understand. Explain that idea using a simple real-life analogy, without technical jargon.
@@ -42,7 +42,7 @@ Only continue explaining the remaining content after I answer all three correctl
 
 Content: [PASTE HERE]
 
-4/ Personalized Learning Roadmap:
+4) Personalized Learning Roadmap:
 
 My goal is [GOAL], not just to learn [SKILL]. I want to achieve [SPECIFIC RESULT] within
 
@@ -63,7 +63,7 @@ What I should avoid to save time
 If the plan won't realistically help me reach my goal, improve it until it does.
 
 
-5/ The Knowledge Gap Finder:
+5) The Knowledge Gap Finder:
 
 I believe I'm proficient in [SKILL].
 
@@ -74,7 +74,7 @@ After each answer, explain what it says about my strengths and the gaps in my un
 Be direct and honest. If my knowledge is superficial, point it out clearly and tell me what I need to improve.
 
 
-6/ The Feynman Learning Test:
+6) The Feynman Learning Test:
 
 I just finished learning [TOPIC].
 
